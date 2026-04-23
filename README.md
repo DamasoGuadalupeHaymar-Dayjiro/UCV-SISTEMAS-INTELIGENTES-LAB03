@@ -1,0 +1,2 @@
+# UCV-SISTEMAS-INTELIGENTES-LAB03
+Analisi de Patrones
